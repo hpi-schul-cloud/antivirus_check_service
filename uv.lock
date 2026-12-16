@@ -101,7 +101,7 @@ requires-dist = [
     { name = "aiohttp", specifier = "==3.14.5" },
     { name = "click", specifier = "==8.5.1" },
     { name = "environs", specifier = "==15.3.0" },
-    { name = "pika", specifier = "==1.4.2" },
+    { name = "pika", specifier = "==1.5.1" },
     { name = "pyclamd", specifier = "==0.4.0" },
     { name = "pyyaml", specifier = "==6.0.4" },
     { name = "requests", specifier = "==2.34.2" },
@@ -285,11 +285,11 @@ wheels = [
 
 [[package]]
 name = "pika"
-version = "1.4.2"
+version = "1.5.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/5c/06/a5e4589eccb22be5790bf1327e20c5387b64327daa40c4d857cf9265ec3c/pika-1.4.2.tar.gz", hash = "sha256:48d1f50297e76be4fc798fd5232d4d532d7a4758e51f7c0ae6c4004b9808a26b", size = 154365, upload-time = "2026-07-23T02:11:26.003Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/28/60/713e84542601bcc09e9b73fab5100687d55bde7d08b8958f69425c63d983/pika-1.5.1.tar.gz", hash = "sha256:da53d09a683bcf802e03dd6fe1cc807d33174704edd27ad9458908b7ee89c1d5", size = 207770, upload-time = "2026-12-02T21:00:32.511Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/d0/82/3b047c707700e08539cde489475eb5eaca13550599baaa17a8da038003e7/pika-1.4.2-py3-none-any.whl", hash = "sha256:b1df7389cdffaa45856bd01ade4e81bd488e0e199c443faf0c7bea89015f373f", size = 165087, upload-time = "2026-07-23T02:11:24.712Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/6a/1adfa61c61f425f2192409c69ea1c4ecc5470f42fa453ff3f57d713a7a9b/pika-1.5.1-py3-none-any.whl", hash = "sha256:251ec51a8064edeac1c41e549355774beb8cc9662b646e7a87b1794fda0a47ce", size = 217921, upload-time = "2026-12-02T21:00:30.667Z" },
 ]
 
 [[package]]
